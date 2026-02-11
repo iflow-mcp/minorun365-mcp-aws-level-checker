@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-aws-level-checker"
+name = "iflow-mcp_minorun365-mcp-aws-level-checker"
 version = "0.1.1"
 description = "AWS技術ブログのレベルを分析するMCPサーバー"
 readme = "README.md"
@@ -27,3 +27,6 @@ dependencies = [
 
 [project.scripts]
 mcp-aws-level-checker = "mcp_aws_level_checker.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_aws_level_checker"]
